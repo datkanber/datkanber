@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.datkanber.org/">
-    <img src="./assets/hero.svg" width="100%" alt="Burak Kanber’s portfolio" />
+    <img src="./assets/hero.svg" width="100%" alt="Burak Kanber’s portfolio, featuring the UR10e arm from the MATISSE digital twin" />
   </a>
 </p>
 
@@ -27,6 +27,8 @@ Our three-person team at Eskişehir Osmangazi University won **first place in Eu
 ### [![MATISSE Monitoring Tool](./assets/matisse.svg)](https://www.asrlab.cloud/)
 
 I built a digital twin of a robotic factory as its sole developer. Engineers can follow live robot movements in a browser and practise assembly tasks in VR. I cut the IFARLAB cell's 3D model download from **54 MB to about 6 MB** to help sustain **72 Hz on Meta Quest 3**.
+
+[Explore the UR10e model used in this profile](https://github.com/datkanber/ESOGU-MonitoringTool/tree/56c31a58bd4146b87545e4a7c7462352fb043bfd/client/public/meshes/ur10e)
 
 ### [![GeoKnow Cloud](./assets/geoknow.svg)](https://geoknow.asrlab.cloud/)
 
