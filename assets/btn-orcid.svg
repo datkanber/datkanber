@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 36" width="96" height="36" role="img" aria-labelledby="title">
+  <title id="title">ORCID</title>
+  <style>.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }</style>
+  <rect x="0.75" y="0.75" width="94.5" height="34.5" rx="9" fill="#0E202E" stroke="#264552" stroke-width="1.2"/>
+  <circle cx="20.5" cy="18" r="7.5" fill="#A6CE39" fill-opacity="0.18" stroke="#A6CE39" stroke-width="1.1"/>
+  <text x="20.5" y="21.5" text-anchor="middle" class="sans" font-size="9.2" font-weight="800" fill="#A6CE39">iD</text>
+  <text x="35" y="22.5" class="sans" font-size="13" font-weight="600" fill="#E2E8F0">ORCID</text>
+</svg>

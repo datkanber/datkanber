@@ -1,63 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 184" width="800" height="184" role="img" aria-labelledby="title desc">
-  <title id="title">Huawei ICT Competition 2025–2026 · Cloud Track</title>
-  <desc id="desc">ESOGÜ team · Global Second Prize · Shenzhen, June 2026</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 94" width="880" height="94" role="img" aria-labelledby="title desc">
+  <title id="title">Huawei ICT Competition 2025–2026 — Global Second Prize (Cloud Track)</title>
+  <desc id="desc">1st in Europe, Global 2nd Prize in Shenzhen (June 2026), plus 2x Huawei Cloud Certified Developer Associate in AI and Tech Essentials.</desc>
   <defs>
-    <linearGradient id="paper" x2="1" y2=".3" gradientUnits="objectBoundingBox">
-      <stop stop-color="#fffbf3"/>
-      <stop offset=".65" stop-color="#f4ede1"/>
-      <stop offset="1" stop-color="#e2d7c9"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A1520"/>
+      <stop offset="55%" stop-color="#0E2230"/>
+      <stop offset="100%" stop-color="#153540"/>
     </linearGradient>
-    <linearGradient id="gold" x2=".85" y2="1">
-      <stop stop-color="#a56b16"/>
-      <stop offset=".28" stop-color="#ffedac"/>
-      <stop offset=".52" stop-color="#dfaa43"/>
-      <stop offset=".72" stop-color="#ffdf84"/>
-      <stop offset="1" stop-color="#af751c"/>
+    <linearGradient id="crimsonBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#9F1239"/>
     </linearGradient>
-    <pattern id="engraving" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
-      <path d="M0 0v7" stroke="#79685b" opacity=".16"/>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B7791F"/>
+      <stop offset="30%" stop-color="#FEF08A"/>
+      <stop offset="55%" stop-color="#EAB308"/>
+      <stop offset="78%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#A16207"/>
+    </linearGradient>
+    <radialGradient id="medalGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FACC15" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.8" fill="#7DD3FC" opacity="0.12"/>
     </pattern>
-    <clipPath id="card"><rect x="1" y="1" width="798" height="182" rx="13"/></clipPath>
-    <clipPath id="face"><circle cx="677" cy="106" r="53"/></clipPath>
+    <clipPath id="card"><rect x="1" y="1" width="878" height="92" rx="10"/></clipPath>
+    <clipPath id="medalFace"><circle cx="812" cy="52" r="27"/></clipPath>
     <style>
-      text { font-family: 'Segoe UI', Arial, sans-serif; fill: #242633; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, monospace; }
       .sheen { opacity: 0; }
       @media (prefers-reduced-motion: no-preference) {
-        .sheen { opacity: .5; animation: polish 4.8s ease-in-out -1s infinite; }
+        .sheen { opacity: 0.55; animation: polish 4.6s ease-in-out -0.8s infinite; }
       }
       @keyframes polish {
-        0%, 18% { transform: translateX(-100px); }
-        66%, 100% { transform: translateX(125px); }
+        0%, 20%   { transform: translateX(-65px); }
+        65%, 100% { transform: translateX(75px); }
       }
     </style>
   </defs>
+
   <g clip-path="url(#card)">
-    <rect width="800" height="184" fill="url(#paper)"/>
-    <path d="M570 0h230v184H520z" fill="#18313a"/>
-    <g fill="none" stroke="#aec3b9" opacity=".42">
-      <circle cx="677" cy="104" r="74"/>
-      <circle cx="677" cy="104" r="82" stroke-dasharray="2 5"/>
-      <circle cx="677" cy="104" r="109"/>
-      <circle cx="677" cy="104" r="138"/>
+    <rect width="880" height="94" fill="url(#bg)"/>
+    <rect width="880" height="94" fill="url(#dots)"/>
+    <!-- Subtle left accent bar in Huawei crimson -->
+    <rect x="0" y="0" width="4" height="94" fill="url(#crimsonBar)"/>
+
+    <!-- Right-side dark architectural wedge behind medal -->
+    <path d="M744 0h136v94H718z" fill="#08121B" opacity="0.72"/>
+    <circle cx="812" cy="52" r="56" fill="url(#medalGlow)"/>
+    <g fill="none" stroke="#6496A8" opacity="0.24">
+      <circle cx="812" cy="52" r="40"/>
+      <circle cx="812" cy="52" r="52" stroke-dasharray="2 5"/>
+      <circle cx="812" cy="52" r="68"/>
     </g>
-    <!-- Huawei symbol from Simple Icons 11.15.0 (CC0), icons/huawei.svg -->
-    <g transform="translate(34 21) scale(1.3)" fill="#c5172d">
+
+    <!-- Huawei petal mark (Simple Icons CC0) -->
+    <g transform="translate(22 14) scale(0.95)" fill="#E11D48">
       <path d="M3.67 6.14S1.82 7.91 1.72 9.78v.35c.08 1.51 1.22 2.4 1.22 2.4 1.83 1.79 6.26 4.04 7.3 4.55 0 0 .06.03.1-.01l.02-.04v-.04C7.52 10.8 3.67 6.14 3.67 6.14zM9.65 18.6c-.02-.08-.1-.08-.1-.08l-7.38.26c.8 1.43 2.15 2.53 3.56 2.2.96-.25 3.16-1.78 3.88-2.3.06-.05.04-.09.04-.09zm.08-.78C6.49 15.63.21 12.28.21 12.28c-.15.46-.2.9-.21 1.3v.07c0 1.07.4 1.82.4 1.82.8 1.69 2.34 2.2 2.34 2.2.7.3 1.4.31 1.4.31.12.02 4.4 0 5.54 0 .05 0 .08-.05.08-.05v-.06c0-.03-.03-.05-.03-.05zM9.06 3.19a3.42 3.42 0 00-2.57 3.15v.41c.03.6.16 1.05.16 1.05.66 2.9 3.86 7.65 4.55 8.65.05.05.1.03.1.03a.1.1 0 00.06-.1c1.06-10.6-1.11-13.42-1.11-13.42-.32.02-1.19.23-1.19.23zm8.299 2.27s-.49-1.8-2.44-2.28c0 0-.57-.14-1.17-.22 0 0-2.18 2.81-1.12 13.43.01.07.06.08.06.08.07.03.1-.03.1-.03.72-1.03 3.9-5.76 4.55-8.64 0 0 .36-1.4.02-2.34zm-2.92 13.07s-.07 0-.09.05c0 0-.01.07.03.1.7.51 2.85 2 3.88 2.3 0 0 .16.05.43.06h.14c.69-.02 1.9-.37 3-2.26l-7.4-.25zm7.83-8.41c.14-2.06-1.94-3.97-1.94-3.98 0 0-3.85 4.66-6.67 10.8 0 0-.03.08.02.13l.04.01h.06c1.06-.53 5.46-2.77 7.28-4.54 0 0 1.15-.93 1.21-2.42zm1.52 2.14s-6.28 3.37-9.52 5.55c0 0-.05.04-.03.11 0 0 .03.06.07.06 1.16 0 5.56 0 5.67-.02 0 0 .57-.02 1.27-.29 0 0 1.56-.5 2.37-2.27 0 0 .73-1.45.17-3.14z"/>
     </g>
-    <text x="78" y="47" font-size="23" font-weight="650">Huawei ICT Competition 2025–2026</text>
-    <text x="32" y="111" style="font: 54px Georgia, serif; fill: #192d36" letter-spacing="-1.8">Global Second Prize</text>
-    <text x="35" y="150" font-size="23" fill="#433e43">Cloud Track · Shenzhen · June 2026</text>
-    <path d="M621 0h39l37 58-26 18z" fill="#97172e"/>
-    <path d="M690 0h39l-48 76-25-18z" fill="#c32c40"/>
-    <path d="M699 0h5l-43 66-3-5z" fill="#edf0ed" opacity=".85"/>
-    <circle cx="677" cy="106" r="59" fill="#87551d"/>
-    <circle cx="677" cy="104" r="58" fill="url(#gold)" stroke="#ffebac" stroke-width="2"/>
-    <circle cx="677" cy="104" r="51" fill="none" stroke="#89591a" stroke-dasharray="1 3"/>
-    <circle cx="677" cy="104" r="46" fill="url(#engraving)" stroke="#ad792c"/>
-    <text x="677" y="124" text-anchor="middle" style="font: bold 58px Georgia, serif; fill: #573717">II</text>
-    <g clip-path="url(#face)">
-      <path class="sheen" d="M614 160l35-110h16l-35 110z" fill="#fff"/>
+
+    <!-- Main Award Copy (clean modern sans-serif, compact) -->
+    <text x="53" y="30" class="mono" font-size="11.2" font-weight="600" fill="#94B5C4" letter-spacing="0.8">HUAWEI ICT COMPETITION 2025–2026  ·  CLOUD TRACK</text>
+    <text x="23" y="61" class="sans" font-size="26" font-weight="700" fill="#F8FAFC" letter-spacing="-0.4">Global Second Prize</text>
+    <text x="274" y="60" class="sans" font-size="14" font-weight="600" fill="#F5C451">·  1st in Europe</text>
+    <text x="24" y="81" class="sans" font-size="12.5" font-weight="500" fill="#B8CCD8">Shenzhen Global Final (40+ countries) · ESOGÜ Team · 2× Huawei Cloud Certified Developer (AI &amp; Tech Essentials)</text>
+
+    <!-- Compact Gold Medal II -->
+    <path d="M783 0h21l18 28-14 9z" fill="#9F1239"/>
+    <path d="M819 0h21l-24 37-13-9z" fill="#E11D48"/>
+    <path d="M823 0h3.5l-21 32-2-2.5z" fill="#F8FAFC" opacity="0.8"/>
+    <circle cx="812" cy="53" r="30" fill="#713F12"/>
+    <circle cx="812" cy="52" r="29" fill="url(#gold)" stroke="#FEF08A" stroke-width="1.4"/>
+    <circle cx="812" cy="52" r="24" fill="none" stroke="#854D0E" stroke-dasharray="1.5 2.5"/>
+    <text x="812" y="61" text-anchor="middle" class="sans" font-size="25" font-weight="700" fill="#422006" letter-spacing="0.5">II</text>
+    <g clip-path="url(#medalFace)">
+      <path class="sheen" d="M778 82l20-62h11l-20 62z" fill="#FFFFFF"/>
     </g>
   </g>
-  <rect x="1" y="1" width="798" height="182" rx="13" fill="none" stroke="#cbbbaf"/>
+  <rect x="1" y="1" width="878" height="92" rx="10" fill="none" stroke="#264552" stroke-width="1.4"/>
 </svg>
