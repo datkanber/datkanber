@@ -25,9 +25,53 @@
       <stop offset="100%" stop-color="#0F172A" />
     </linearGradient>
 
+    <linearGradient id="scanGlow">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0" />
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="scanEdge">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0" />
+      <stop offset="55%" stop-color="#67E8F9" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
+    </linearGradient>
+
+    <path id="leftTrace" d="M0 113h63l23-23h43l24-24h58" pathLength="100" />
+    <path id="rightTrace" d="M880 63h-62l-24 24h-43l-24 24h-58" pathLength="100" />
+
     <style>
       .name { font: 700 56px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F8FAFC; letter-spacing: -1px; }
       .subtitle { font: 500 26px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; fill: #BAE6FD; }
+      .scan { transform: translateX(-280px); }
+
+      .trace { fill: none; stroke-width: 1.5; }
+      .trace-base { opacity: 0.35; }
+      .trace-signal { opacity: 0; stroke-dasharray: 18 110; stroke-linecap: round; }
+      .node-halo { fill: none; opacity: 0.35; }
+
+      @media (prefers-reduced-motion: no-preference) {
+        .scan { animation: scan 5s linear -1.2s infinite; }
+        .trace-signal { animation: signal 3.2s linear -0.7s infinite; }
+        .node-halo { animation: pulse 2.8s ease-in-out infinite; }
+        .right .trace-signal, .right .node-halo { animation-delay: -1.8s; }
+      }
+
+      @keyframes scan {
+        from { transform: translateX(-280px); }
+        to { transform: translateX(880px); }
+      }
+
+      @keyframes signal {
+        0% { opacity: 0; stroke-dashoffset: 18; }
+        15%, 75% { opacity: 1; }
+        90%, 100% { opacity: 0; stroke-dashoffset: -100; }
+      }
+
+      @keyframes pulse {
+        0%, 100% { opacity: 0.2; }
+        50% { opacity: 0.9; }
+      }
     </style>
   </defs>
 
@@ -37,6 +81,25 @@
     <rect x="1" y="1" width="878" height="168" fill="url(#glowBlue)" />
     <rect x="1" y="1" width="878" height="168" fill="url(#glowTeal)" />
     <rect x="1" y="1" width="878" height="3" fill="url(#topBar)" />
+
+    <g class="scan">
+      <rect width="280" height="170" fill="url(#scanGlow)" />
+      <rect width="280" height="3" fill="url(#scanEdge)" />
+    </g>
+
+    <g stroke="#38BDF8">
+      <use class="trace trace-base" href="#leftTrace" />
+      <use class="trace trace-signal" href="#leftTrace" />
+      <circle class="node-halo" cx="211" cy="66" r="7" />
+      <circle cx="211" cy="66" r="2.5" fill="#7DD3FC" stroke="none" />
+    </g>
+
+    <g class="right" stroke="#2DD4BF">
+      <use class="trace trace-base" href="#rightTrace" />
+      <use class="trace trace-signal" href="#rightTrace" />
+      <circle class="node-halo" cx="669" cy="111" r="7" />
+      <circle cx="669" cy="111" r="2.5" fill="#99F6E4" stroke="none" />
+    </g>
   </g>
 
   <rect x="1" y="1" width="878" height="168" rx="14" fill="none" stroke="#1E293B" stroke-width="1.5" />

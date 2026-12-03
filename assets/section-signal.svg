@@ -1,0 +1,24 @@
+<svg viewBox="0 0 28 20" width="28" height="20" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <path id="signal" d="M2 11h5l3-6 4 11 4-9 2 4h5" pathLength="100" />
+  </defs>
+
+  <style>
+    .pulse { opacity: 0; stroke-dasharray: 29 71; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .pulse { animation: signal 2.8s linear -0.7s infinite; }
+    }
+
+    @keyframes signal {
+      0% { opacity: 0; stroke-dashoffset: 29; }
+      15%, 75% { opacity: 1; }
+      95%, 100% { opacity: 0; stroke-dashoffset: -100; }
+    }
+  </style>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8">
+    <use href="#signal" stroke="#2563EB" />
+    <use class="pulse" href="#signal" stroke="#2DD4BF" />
+  </g>
+</svg>

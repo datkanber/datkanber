@@ -14,7 +14,7 @@
   <a href="https://orcid.org/0009-0006-5688-5372">ORCID</a>
 </p>
 
-## Selected Projects
+## ![](./assets/section-signal.svg) Selected Projects
 
 - [**Fleet Monitoring**](https://fms.datkanber.org/fleet-monitoring) — A dashboard for monitoring vehicle fleets. I co-authored [a paper on IoT data collection and transmission for electric vehicle fleets](https://doi.org/10.1109/SIU66497.2025.11111926).
 - [**GeoKnow Cloud**](https://geoknow.asrlab.cloud/) — A cloud platform for geospatial research.
@@ -22,7 +22,7 @@
 
 Other projects include [ASRLab Cloud](https://www.asrlab.cloud/) and Hilda English for [iOS](https://apps.apple.com/us/app/hilda-english/id6808136792) and [Android](https://play.google.com/store/apps/details?id=com.burakkanber.hildaenglish).
 
-## Research & Affiliations
+## ![](./assets/section-signal.svg) Research & Affiliations
 
 - [**SÜİT**](https://suit.metu.edu.tr/) — I worked on full-stack software and real-time sensor telemetry for a smart cities research project. [Project role](https://hexo-blog-e4j.pages.dev/about/)
 - [**GeoKnow**](https://avesis.ogu.edu.tr/arastirma-grubu/geoknow) — A research group applying knowledge graphs and digital twins to earth sciences.
