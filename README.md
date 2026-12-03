@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  I build cloud platforms, real-time IoT systems, and software for applied research.
+  I build industrial digital twins for the web and VR, and cloud platforms that bring live sensor data into research tools.
 </p>
 
 <p align="center">
@@ -14,13 +14,29 @@
   <a href="https://orcid.org/0009-0006-5688-5372">ORCID</a>
 </p>
 
+<p align="center">
+  <a href="https://ceng.ogu.edu.tr/Haber/Detay/60/esoguden-kuresel-teknolojide-tarihi-basari-ogrencilerimiz-dunya-ikincisi">
+    <img src="./assets/huawei-award.svg" width="100%" alt="Huawei ICT Competition 2025–2026, Cloud Track. Global Second Prize in Shenzhen, June 2026. Read the university announcement." />
+  </a>
+</p>
+
+Our three-person team at Eskişehir Osmangazi University won **first place in Europe** and the **Global Second Prize** in the Huawei ICT Competition Cloud Track. I also hold two **Huawei Cloud Certified Developer (Associate)** certifications in AI and Tech Essentials.
+
 ## ![](./assets/section-signal.svg) Selected Projects
 
-- [**Fleet Monitoring**](https://fms.datkanber.org/fleet-monitoring) — A dashboard for monitoring vehicle fleets. I co-authored [a paper on IoT data collection and transmission for electric vehicle fleets](https://doi.org/10.1109/SIU66497.2025.11111926).
-- [**GeoKnow Cloud**](https://geoknow.asrlab.cloud/) — A cloud platform for geospatial research.
-- [**PostBench**](https://postbench.datkanber.org/) — A benchmarking project.
+### [MATISSE Monitoring Tool](https://www.asrlab.cloud/)
 
-Other projects include [ASRLab Cloud](https://www.asrlab.cloud/) and Hilda English for [iOS](https://apps.apple.com/us/app/hilda-english/id6808136792) and [Android](https://play.google.com/store/apps/details?id=com.burakkanber.hildaenglish).
+I built a digital twin of a robotic factory as its sole developer. Engineers can follow live robot movements in a browser and practise assembly tasks in VR. I cut the IFARLAB cell's 3D model download from **54 MB to about 6 MB** to help sustain **72 Hz on Meta Quest 3**.
+
+### [GeoKnow Cloud](https://geoknow.asrlab.cloud/)
+
+I led development of a tool that helps paleontologists identify foraminifera from a specimen photo or observed shell features. Its Neo4j knowledge graph covers **75 genera**, and researchers can inspect the evidence for each candidate.
+
+### [Fleet Monitoring](https://fms.datkanber.org/fleet-monitoring)
+
+I built the web application for monitoring an electric vehicle fleet. It processes telemetry from **50+ IoT sensors** with sub-second latency using FIWARE and MQTT. [Read our IEEE paper](https://doi.org/10.1109/SIU66497.2025.11111926).
+
+Other projects include [PostBench](https://postbench.datkanber.org/) and Hilda English for [iOS](https://apps.apple.com/us/app/hilda-english/id6808136792) and [Android](https://play.google.com/store/apps/details?id=com.burakkanber.hildaenglish).
 
 ## ![](./assets/section-signal.svg) Research & Affiliations
 
