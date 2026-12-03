@@ -1,111 +1,58 @@
-<svg viewBox="0 0 880 170" width="880" height="170" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" width="880" height="220" role="img" aria-labelledby="title">
+  <title id="title">Burak Kanber · Industrial digital twins, cloud and IoT</title>
   <defs>
-    <clipPath id="cardClip">
-      <rect x="1" y="1" width="878" height="168" rx="14" />
-    </clipPath>
-
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.55" />
+    <linearGradient id="night">
+      <stop stop-color="#101d28"/>
+      <stop offset=".55" stop-color="#132a35"/>
+      <stop offset="1" stop-color="#204447"/>
+    </linearGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#b6ddd4" opacity=".25"/>
     </pattern>
-
-    <radialGradient id="glowBlue" cx="18%" cy="20%" r="55%">
-      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
-    </radialGradient>
-
-    <radialGradient id="glowTeal" cx="85%" cy="85%" r="55%">
-      <stop offset="0%" stop-color="#0F766E" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
-    </radialGradient>
-
-    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0F172A" />
-      <stop offset="35%" stop-color="#2563EB" />
-      <stop offset="65%" stop-color="#14B8A6" />
-      <stop offset="100%" stop-color="#0F172A" />
-    </linearGradient>
-
-    <linearGradient id="scanGlow">
-      <stop offset="0%" stop-color="#2563EB" stop-opacity="0" />
-      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.28" />
-      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
-    </linearGradient>
-
-    <linearGradient id="scanEdge">
-      <stop offset="0%" stop-color="#2563EB" stop-opacity="0" />
-      <stop offset="55%" stop-color="#67E8F9" />
-      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
-    </linearGradient>
-
-    <path id="leftTrace" d="M0 113h63l23-23h43l24-24h58" pathLength="100" />
-    <path id="rightTrace" d="M880 63h-62l-24 24h-43l-24 24h-58" pathLength="100" />
-
+    <clipPath id="panel"><rect width="880" height="220" rx="14"/></clipPath>
+    <g id="joint">
+      <circle r="14" fill="#26434c" stroke="#bbd3cc" stroke-width="2"/>
+      <circle r="8" fill="#91bab2"/>
+      <circle r="3" fill="#223943"/>
+    </g>
     <style>
-      .name { font: 700 56px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F8FAFC; letter-spacing: -1px; }
-      .subtitle { font: 500 26px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; fill: #BAE6FD; }
-      .scan { transform: translateX(-280px); }
-
-      .trace { fill: none; stroke-width: 1.5; }
-      .trace-base { opacity: 0.35; }
-      .trace-signal { opacity: 0; stroke-dasharray: 18 110; stroke-linecap: round; }
-      .node-halo { fill: none; opacity: 0.35; }
-
+      .wrist { transform-origin: 701px 61px; }
       @media (prefers-reduced-motion: no-preference) {
-        .scan { animation: scan 5s linear -1.2s infinite; }
-        .trace-signal { animation: signal 3.2s linear -0.7s infinite; }
-        .node-halo { animation: pulse 2.8s ease-in-out infinite; }
-        .right .trace-signal, .right .node-halo { animation-delay: -1.8s; }
+        .wrist { animation: articulate 4s ease-in-out infinite alternate; }
+        .contour { animation: orbit 12s linear infinite; }
       }
-
-      @keyframes scan {
-        from { transform: translateX(-280px); }
-        to { transform: translateX(880px); }
-      }
-
-      @keyframes signal {
-        0% { opacity: 0; stroke-dashoffset: 18; }
-        15%, 75% { opacity: 1; }
-        90%, 100% { opacity: 0; stroke-dashoffset: -100; }
-      }
-
-      @keyframes pulse {
-        0%, 100% { opacity: 0.2; }
-        50% { opacity: 0.9; }
-      }
+      @keyframes articulate { from { transform: rotate(-6deg); } to { transform: rotate(9deg); } }
+      @keyframes orbit { to { stroke-dashoffset: -54; } }
     </style>
   </defs>
-
-  <g clip-path="url(#cardClip)">
-    <rect x="1" y="1" width="878" height="168" fill="#0B1120" />
-    <rect x="1" y="1" width="878" height="168" fill="url(#grid)" />
-    <rect x="1" y="1" width="878" height="168" fill="url(#glowBlue)" />
-    <rect x="1" y="1" width="878" height="168" fill="url(#glowTeal)" />
-    <rect x="1" y="1" width="878" height="3" fill="url(#topBar)" />
-
-    <g class="scan">
-      <rect width="280" height="170" fill="url(#scanGlow)" />
-      <rect width="280" height="3" fill="url(#scanEdge)" />
+  <g clip-path="url(#panel)">
+    <rect width="880" height="220" fill="url(#night)"/>
+    <rect x="510" width="370" height="220" fill="url(#dots)"/>
+    <g fill="none" stroke="#8cb5b1" opacity=".34">
+      <circle cx="715" cy="118" r="135"/>
+      <circle class="contour" cx="715" cy="118" r="111" stroke-dasharray="2 7"/>
+      <path d="M539 181h321M590 198h194M615 28v145" stroke-dasharray="4 7"/>
+      <path d="M549 173v16m-8-8h16m273-153v16m-8-8h16"/>
     </g>
-
-    <g stroke="#38BDF8">
-      <use class="trace trace-base" href="#leftTrace" />
-      <use class="trace trace-signal" href="#leftTrace" />
-      <circle class="node-halo" cx="211" cy="66" r="7" />
-      <circle cx="211" cy="66" r="2.5" fill="#7DD3FC" stroke="none" />
+    <g stroke-linejoin="round">
+      <ellipse cx="665" cy="184" rx="70" ry="9" fill="#08191f" opacity=".65"/>
+      <path d="M621 177l15-13h51l19 13v7h-85z" fill="#8faba9" stroke="#c4d6ce"/>
+      <path d="M636 163l7-24h30l12 24z" fill="#66878b" stroke="#c0d7cf"/>
+      <path d="M649 149l-32-52 19-12 40 49-3 16z" fill="#e2e2cd" stroke="#a3b9b5" stroke-width="2"/>
+      <path d="M659 138l-29-41" stroke="#65878a" stroke-width="5"/>
+      <path d="M622 80l73-31 14 20-71 36-16-5z" fill="#d6ded1" stroke="#abc1b8" stroke-width="2"/>
+      <path d="M643 86l43-19" stroke="#63858a" stroke-width="5" stroke-linecap="round"/>
+      <g class="wrist">
+        <path d="M703 52l53 18 9 10-6 12-57-20z" fill="#749b9b" stroke="#d1ded2" stroke-width="2"/>
+        <path d="M752 77l24 8-4 12-24-8z" fill="#bacdc1"/>
+        <path d="M775 87l12 4 4 10m-20-5 10 6 9-1" fill="none" stroke="#ffbd80" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <use href="#joint" x="701" y="61"/>
+      <use href="#joint" x="629" y="92"/>
+      <use href="#joint" x="657" y="144"/>
     </g>
-
-    <g class="right" stroke="#2DD4BF">
-      <use class="trace trace-base" href="#rightTrace" />
-      <use class="trace trace-signal" href="#rightTrace" />
-      <circle class="node-halo" cx="669" cy="111" r="7" />
-      <circle cx="669" cy="111" r="2.5" fill="#99F6E4" stroke="none" />
-    </g>
-  </g>
-
-  <rect x="1" y="1" width="878" height="168" rx="14" fill="none" stroke="#1E293B" stroke-width="1.5" />
-
-  <g text-anchor="middle">
-    <text x="440" y="79" class="name">Burak Kanber</text>
-    <text x="440" y="122" class="subtitle">Cloud · IoT · Digital Twins</text>
+    <path d="M44 46h47" stroke="#ffba81" stroke-width="4"/>
+    <text x="39" y="125" font-family="Georgia, 'Times New Roman', serif" font-size="76" letter-spacing="-3" fill="#fff6e9">Burak Kanber</text>
+    <text x="44" y="169" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#bcdcd4">Industrial digital twins · Cloud · IoT</text>
   </g>
 </svg>

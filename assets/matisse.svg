@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 100" width="800" height="100" role="img" aria-labelledby="title">
+  <title id="title">MATISSE Monitoring Tool · WebXR factory simulation · 72 Hz, on Meta Quest 3</title>
+  <rect x="1" y="1" width="798" height="98" rx="11" fill="#e6f2ec" stroke="#c9e3d8" stroke-width="2"/>
+  <g color="#194e4a" transform="translate(8 4)">
+    <g fill="none" stroke="currentColor" stroke-linejoin="round">
+      <path d="M9 70l34-12 38 13-36 15z" fill="#aecfc0"/>
+      <path d="M32 70V57l10-5 11 5v13l-11 5z" fill="#f8fbef"/>
+      <path d="M42 58L25 35l7-6 17 24zM27 29l26-15 6 8-27 16z" fill="#e4eee2" stroke-width="2"/>
+      <path d="M55 18l17 8-3 6-16-8zM69 29l6 1 3 6m-12-4 5 5h6" stroke-width="2.5"/>
+      <g fill="#fff8e9" stroke-width="3"><circle cx="43" cy="56" r="6"/><circle cx="30" cy="33" r="6"/><circle cx="56" cy="19" r="5"/></g>
+    </g>
+  </g>
+  <path d="M108 18v64M540 20v60" stroke="#194e4a" opacity=".22"/>
+  <g fill="#194e4a">
+    <text x="128" y="48" font-family="Georgia, serif" font-size="34">MATISSE Monitoring Tool</text>
+    <text x="130" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="21">WebXR factory simulation</text>
+    <text x="561" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="33" font-weight="650">72 Hz</text>
+    <text x="562" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="19">on Meta Quest 3</text>
+  </g>
+</svg>

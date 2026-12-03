@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 100" width="800" height="100" role="img" aria-labelledby="title">
+  <title id="title">GeoKnow Cloud · Fossil identification · 75 genera, in the knowledge graph</title>
+  <rect x="1" y="1" width="798" height="98" rx="11" fill="#f7eedf" stroke="#ead9bf" stroke-width="2"/>
+  <g color="#654727" transform="translate(8 4)">
+    <g stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M39 76C18 75 9 55 15 39 21 19 37 11 55 15c16 3 25 19 23 35-3 19-20 28-39 26z" fill="#f9efd8"/>
+      <path d="M39 76c-13-12-14-35 0-46 13-10 29-2 30 11 2 13-9 22-19 20-10-1-16-12-10-19 5-7 15-5 16 2 2 5-4 9-7 6" fill="none"/>
+      <path d="M30 59L14 51m17-5-13-15m19 2-4-15m16 9 7-12m5 15 11-5m-4 15 10 1m-13 11 11 4m-21 6 5 11m-18-14-7 11m2-24-7-2m18-9 1-7" fill="none"/>
+      <path d="M22 84h44m-44-3v6m44-6v6" opacity=".55"/>
+    </g>
+  </g>
+  <path d="M108 18v64M540 20v60" stroke="#654727" opacity=".22"/>
+  <g fill="#654727">
+    <text x="128" y="48" font-family="Georgia, serif" font-size="34">GeoKnow Cloud</text>
+    <text x="130" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="21">Fossil identification</text>
+    <text x="561" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="33" font-weight="650">75 genera</text>
+    <text x="562" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="19">in the knowledge graph</text>
+  </g>
+</svg>

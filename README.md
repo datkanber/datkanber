@@ -24,15 +24,15 @@ Our three-person team at Eskişehir Osmangazi University won **first place in Eu
 
 ## ![](./assets/section-signal.svg) Selected Projects
 
-### [MATISSE Monitoring Tool](https://www.asrlab.cloud/)
+### [![MATISSE Monitoring Tool](./assets/matisse.svg)](https://www.asrlab.cloud/)
 
 I built a digital twin of a robotic factory as its sole developer. Engineers can follow live robot movements in a browser and practise assembly tasks in VR. I cut the IFARLAB cell's 3D model download from **54 MB to about 6 MB** to help sustain **72 Hz on Meta Quest 3**.
 
-### [GeoKnow Cloud](https://geoknow.asrlab.cloud/)
+### [![GeoKnow Cloud](./assets/geoknow.svg)](https://geoknow.asrlab.cloud/)
 
 I led development of a tool that helps paleontologists identify foraminifera from a specimen photo or observed shell features. Its Neo4j knowledge graph covers **75 genera**, and researchers can inspect the evidence for each candidate.
 
-### [Fleet Monitoring](https://fms.datkanber.org/fleet-monitoring)
+### [![Fleet Monitoring](./assets/fleet.svg)](https://fms.datkanber.org/fleet-monitoring)
 
 I built the web application for monitoring an electric vehicle fleet. It processes telemetry from **50+ IoT sensors** with sub-second latency using FIWARE and MQTT. [Read our IEEE paper](https://doi.org/10.1109/SIU66497.2025.11111926).
 

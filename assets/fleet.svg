@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 100" width="800" height="100" role="img" aria-labelledby="title">
+  <title id="title">Fleet Monitoring · Electric vehicle telemetry · 50+ sensors, sub-second latency</title>
+  <rect x="1" y="1" width="798" height="98" rx="11" fill="#e8eff6" stroke="#ccdceb" stroke-width="2"/>
+  <g color="#234569" transform="translate(8 4)">
+    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 26l64 43M19 12l61 40M12 56l32-42m-7 65 39-49M10 71l56-57" opacity=".22" stroke-width="3"/>
+      <path d="M17 66l17-22 14 9 21-29" stroke-width="5"/>
+      <path d="M17 66l17-22 14 9 21-29" stroke="#b9e7f1" stroke-width="1.5" stroke-dasharray="3 4"/>
+      <circle cx="17" cy="66" r="6" fill="#f5faff" stroke-width="2"/>
+      <path d="M60 21a9 9 0 1 1 18 0c0 7-9 17-9 17s-9-10-9-17z" fill="#284b6c"/><circle cx="69" cy="21" r="3" fill="#fff" stroke="none"/>
+    </g>
+  </g>
+  <path d="M108 18v64M540 20v60" stroke="#234569" opacity=".22"/>
+  <g fill="#234569">
+    <text x="128" y="48" font-family="Georgia, serif" font-size="34">Fleet Monitoring</text>
+    <text x="130" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="21">Electric vehicle telemetry</text>
+    <text x="561" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="33" font-weight="650">50+ sensors</text>
+    <text x="562" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="19">sub-second latency</text>
+  </g>
+</svg>
