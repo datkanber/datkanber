@@ -1,0 +1,48 @@
+<svg viewBox="0 0 880 170" width="880" height="170" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="878" height="168" rx="14" />
+    </clipPath>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.55" />
+    </pattern>
+
+    <radialGradient id="glowBlue" cx="18%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowTeal" cx="85%" cy="85%" r="55%">
+      <stop offset="0%" stop-color="#0F766E" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="35%" stop-color="#2563EB" />
+      <stop offset="65%" stop-color="#14B8A6" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+
+    <style>
+      .name { font: 700 56px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F8FAFC; letter-spacing: -1px; }
+      .subtitle { font: 500 26px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; fill: #BAE6FD; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="878" height="168" fill="#0B1120" />
+    <rect x="1" y="1" width="878" height="168" fill="url(#grid)" />
+    <rect x="1" y="1" width="878" height="168" fill="url(#glowBlue)" />
+    <rect x="1" y="1" width="878" height="168" fill="url(#glowTeal)" />
+    <rect x="1" y="1" width="878" height="3" fill="url(#topBar)" />
+  </g>
+
+  <rect x="1" y="1" width="878" height="168" rx="14" fill="none" stroke="#1E293B" stroke-width="1.5" />
+
+  <g text-anchor="middle">
+    <text x="440" y="79" class="name">Burak Kanber</text>
+    <text x="440" y="122" class="subtitle">Cloud · IoT · Digital Twins</text>
+  </g>
+</svg>
