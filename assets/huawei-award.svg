@@ -7,12 +7,12 @@
       <stop offset=".65" stop-color="#f4ede1"/>
       <stop offset="1" stop-color="#e2d7c9"/>
     </linearGradient>
-    <linearGradient id="silver" x2=".85" y2="1">
-      <stop stop-color="#74828e"/>
-      <stop offset=".28" stop-color="#fff"/>
-      <stop offset=".52" stop-color="#c5ced3"/>
-      <stop offset=".72" stop-color="#f5f5ef"/>
-      <stop offset="1" stop-color="#939da6"/>
+    <linearGradient id="gold" x2=".85" y2="1">
+      <stop stop-color="#a56b16"/>
+      <stop offset=".28" stop-color="#ffedac"/>
+      <stop offset=".52" stop-color="#dfaa43"/>
+      <stop offset=".72" stop-color="#ffdf84"/>
+      <stop offset="1" stop-color="#af751c"/>
     </linearGradient>
     <pattern id="engraving" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
       <path d="M0 0v7" stroke="#79685b" opacity=".16"/>
@@ -50,11 +50,11 @@
     <path d="M621 0h39l37 58-26 18z" fill="#97172e"/>
     <path d="M690 0h39l-48 76-25-18z" fill="#c32c40"/>
     <path d="M699 0h5l-43 66-3-5z" fill="#edf0ed" opacity=".85"/>
-    <circle cx="677" cy="106" r="59" fill="#8d8275"/>
-    <circle cx="677" cy="104" r="58" fill="url(#silver)" stroke="#fdfcf9" stroke-width="2"/>
-    <circle cx="677" cy="104" r="51" fill="none" stroke="#687580" stroke-dasharray="1 3"/>
-    <circle cx="677" cy="104" r="46" fill="url(#engraving)" stroke="#8a959c"/>
-    <text x="677" y="124" text-anchor="middle" style="font: bold 58px Georgia, serif; fill: #46525e">II</text>
+    <circle cx="677" cy="106" r="59" fill="#87551d"/>
+    <circle cx="677" cy="104" r="58" fill="url(#gold)" stroke="#ffebac" stroke-width="2"/>
+    <circle cx="677" cy="104" r="51" fill="none" stroke="#89591a" stroke-dasharray="1 3"/>
+    <circle cx="677" cy="104" r="46" fill="url(#engraving)" stroke="#ad792c"/>
+    <text x="677" y="124" text-anchor="middle" style="font: bold 58px Georgia, serif; fill: #573717">II</text>
     <g clip-path="url(#face)">
       <path class="sheen" d="M614 160l35-110h16l-35 110z" fill="#fff"/>
     </g>
