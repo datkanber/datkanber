@@ -13,12 +13,16 @@
 </p>
 
 <p align="center">
-  <sub>3+ years building Web/VR robotic digital twins, real-time IoT platforms &amp; explainable AI · EU Horizon Europe &amp; TÜBİTAK R&amp;D · Open to remote.</sub>
+  <sub>Digital Transformation Consultant · 3+ yrs industrial digital twins, WebXR, IoT &amp; AI · Open to remote across time zones.</sub>
+</p>
+
+<p align="center">
+  <img src="./assets/impact-strip.svg" width="100%" alt="Key impact: Top 2 of 220k+, 54 to 6 MB 72 Hz Quest 3, 98% YOLOv8 recall & -70% RPA cost, IEEE SIU 2025 & 7-country EU Horizon" />
 </p>
 
 <p align="center">
   <a href="https://ceng.ogu.edu.tr/Haber/Detay/60/esoguden-kuresel-teknolojide-tarihi-basari-ogrencilerimiz-dunya-ikincisi">
-    <img src="./assets/huawei-award.svg" width="100%" alt="Huawei ICT Competition 2025–2026 Global Second Prize (Cloud Track) & 1st in Europe" />
+    <img src="./assets/huawei-award.svg" width="100%" alt="Huawei ICT Competition 2025–2026 Global Second Prize (Cloud Track) & 1st in Europe out of 220,000+ entrants" />
   </a>
 </p>
 
@@ -114,38 +118,90 @@
   <strong>Also shipped:</strong>
   <a href="https://github.com/datkanber/ur10e-mixed-reality">UR10e Mixed Reality (Open-Source Unity XR)</a> (<a href="https://www.youtube.com/watch?v=0I0dDsL01yw">Demo Video</a>) ·
   Hilda English (<a href="https://apps.apple.com/us/app/hilda-english/id6808136792">iOS</a> · <a href="https://play.google.com/store/apps/details?id=com.burakkanber.hildaenglish">Android</a>) ·
-  <a href="https://www.datkanber.org/"><strong>View all projects &amp; case studies at datkanber.org ↗</strong></a>
+  <a href="https://www.datkanber.org/"><strong>All case studies at datkanber.org ↗</strong></a>
 </p>
 
-### <img src="./assets/section-signal.svg" height="16" alt="" /> Experience & Credentials
+### <img src="./assets/section-signal.svg" height="16" alt="" /> Experience
 
-| Role | Organization | Period | Key Impact |
-| :--- | :--- | :--- | :--- |
-| **Digital Transformation Consultant** | [MATISSE (EU Horizon)](https://matisse-kdt.eu/) · [IFARLAB-EDIH](https://ifarlab.ogu.edu.tr/) | 2026–Present | Sole dev of Web/VR factory twin, IFARLAB cloud platform, YOLOv8 (98% recall), 7-country plenary (88 attendees) |
-| **Software Consultant & Lead Dev** | [GeoKnow Research Group](https://avesis.ogu.edu.tr/arastirma-grubu/geoknow) | 2026–Present | Lead architect for explainable AI fossil platform (Neo4j/OWL, Gemini VLM, React Three Fiber) |
-| **Software Developer** | [SUIT (TÜBİTAK 1004)](https://suit.metu.edu.tr/) · ESOGÜ | 2024–2025 | Autonomous EV fleet telemetry (50+ sensors, FIWARE/MQTT), self-hosted GitLab, IEEE SIU 2025 paper |
-| **SAP Specialist & Automation Dev** | PCIS Industrial Software | 2023–2024 | SAP R/3 FI/SD, e-Invoice & Dockerized ML-RPA auto-labeling **30,000+ docs (~70% cost cut)** |
+<table>
+  <tr>
+    <td width="48" align="center"><img src="./assets/logos/matisse.png" width="36" height="36" alt="MATISSE" /></td>
+    <td width="34%"><strong>Digital Transformation Consultant</strong><br /><a href="https://matisse-kdt.eu/">MATISSE (EU Horizon)</a> · <a href="https://ifarlab.ogu.edu.tr/">IFARLAB-EDIH</a><br /><sub>Jan 2026 – Present · Hybrid</sub></td>
+    <td>Sole dev of Web/VR factory digital twin, architected IFARLAB cloud platform (Docker/Node/React), trained YOLOv8 (<strong>98% recall</strong>), led digital ops for Istanbul Plenary (<strong>27 partners, 88 participants, 7 countries</strong>).</td>
+  </tr>
+  <tr>
+    <td width="48" align="center"><img src="./assets/logos/geoknow.png" width="36" height="36" alt="GeoKnow" /></td>
+    <td width="34%"><strong>Software Consultant &amp; Lead Dev</strong><br /><a href="https://avesis.ogu.edu.tr/arastirma-grubu/geoknow">GeoKnow Research Group</a><br /><sub>Apr 2026 – Present · Hybrid</sub></td>
+    <td>Lead architect for bilingual explainable AI fossil identification platform combining Neo4j/OWL knowledge graphs, Gemini VLM structured vision scoring, WoRMS API &amp; 3D virtual lab.</td>
+  </tr>
+  <tr>
+    <td width="48" align="center"><img src="./assets/logos/suit.png" width="36" height="36" alt="SUIT" /></td>
+    <td width="34%"><strong>Software Developer</strong><br /><a href="https://suit.metu.edu.tr/">SUIT (TÜBİTAK 1004)</a> · ESOGÜ<br /><sub>Dec 2024 – Dec 2025</sub></td>
+    <td>Built autonomous EV fleet management platform (FIWARE/MQTT, <strong>50+ sensors</strong>, sub-second latency), administered self-hosted GitLab, demonstrated HIL hardware at METU &amp; published at <strong>IEEE SIU 2025</strong>.</td>
+  </tr>
+  <tr>
+    <td width="48" align="center"><img src="./assets/logos/pcis.png" width="36" height="36" alt="PCIS" /></td>
+    <td width="34%"><strong>SAP Specialist &amp; Automation Dev</strong><br />PCIS Industrial Software Solutions<br /><sub>Aug 2023 – Jul 2024 · Istanbul</sub></td>
+    <td>Customized SAP R/3 FI/SD &amp; e-Invoice workflows; engineered Dockerized API + ML-RPA pipeline auto-labeling <strong>30,000+ documents</strong> and cutting manual processing costs by <strong>~70%</strong>.</td>
+  </tr>
+</table>
 
-**Core Stack**
-- **Digital Twin & XR:** `Three.js` `React Three Fiber` `WebXR (Quest 3)` `ROS 2 / URDF` `FreeCAD / Draco glTF` `Unity XR`
-- **Cloud, Backend & IoT:** `Huawei Cloud (ECS, CCE/K8s, OBS, RDS, VPC)` `Docker` `Kubernetes` `Node.js` `Python` `Go` `MQTT` `FIWARE` `SSE / WebSocket`
-- **Data & AI:** `YOLOv8` `PyTorch` `Gemini / OpenAI VLMs` `Neo4j` `OWL Ontologies` `MongoDB` `PostgreSQL` `MariaDB` `Grafana`
+### <img src="./assets/section-signal.svg" height="16" alt="" /> Core Engineering Stack
 
-**Certifications, Publications & Education**
-- **Huawei Cloud Certified Developer (Associate)** — AI & Tech Essentials (Jul 2026 – Jul 2029) · **ICT Summer School Instructor** (ESOGÜ, 2025)
-- **IEEE SIU 2025** — *Implementation of IoT-Based Communication System for Electric Vehicle Fleets* ([IEEE Xplore](https://doi.org/10.1109/SIU66497.2025.11111926))
-- **M.Sc.** Accounting, Auditing & Tax Applications (ESOGÜ, 2025–2027 · NLP greenwashing thesis) · **B.Sc.** Management Information Systems
+<p align="center">
+  <img src="./assets/tech-stack.svg" width="100%" alt="Core Stack: Three.js, WebXR, ROS 2, Unity XR, React, Draco glTF, Huawei Cloud, Docker, Kubernetes, Node.js, Python, Go, FIWARE, MQTT, Cloudflare, YOLOv8, Gemini VLM, Neo4j, MongoDB, PostgreSQL, SAP FI/SD" />
+</p>
+
+### <img src="./assets/section-signal.svg" height="16" alt="" /> Certifications, Publications & Education
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/logos/huawei.png" width="22" height="22" align="absmiddle" alt="Huawei" />&nbsp; <strong>Huawei Cloud Certified Developer (Associate) — AI</strong><br />
+      <sub>Huawei Cloud Europe · Jul 2026 – Jul 2029 · <code>HWENDCAIDA00197585599</code></sub><br /><br />
+      <img src="./assets/logos/huawei.png" width="22" height="22" align="absmiddle" alt="Huawei" />&nbsp; <strong>Huawei Cloud Certified Developer (Associate) — Tech Essentials</strong><br />
+      <sub>Huawei Cloud Europe · Jul 2026 – Jul 2029 · <code>HWENDCTEDA00189586288</code></sub><br /><br />
+      <img src="./assets/logos/esogu.png" width="22" height="22" align="absmiddle" alt="ESOGÜ" />&nbsp; <strong>Instructor, ICT Summer School</strong> (Jira, Kaggle, HF, HIL) · <sub>ESOGÜ, 2025</sub><br /><br />
+      <img src="./assets/logos/itu.png" width="22" height="22" align="absmiddle" alt="ITU" />&nbsp; <strong>Machine Learning Certificate of Expertise</strong> · <sub>Istanbul Technical Univ.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/logos/esogu.png" width="22" height="22" align="absmiddle" alt="ESOGÜ" />&nbsp; <strong>M.Sc. Accounting, Auditing &amp; Tax (Thesis)</strong><br />
+      <sub>Eskişehir Osmangazi University · 2025 – 2027 · NLP greenwashing thesis</sub><br /><br />
+      <img src="./assets/logos/bseu.png" width="22" height="22" align="absmiddle" alt="BŞEÜ" />&nbsp; <strong>B.Sc. Management Information Systems</strong><br />
+      <sub>Bilecik Şeyh Edebali University · 2015 – 2020</sub><br /><br />
+      <strong>IEEE SIU 2025</strong> — <a href="https://doi.org/10.1109/SIU66497.2025.11111926"><em>Implementation of IoT-Based Communication System for EV Fleets</em> ↗</a><br /><br />
+      <strong>Book (In Prep)</strong> — <em>Just Build It: From Consuming to Producing Technology</em> <sub>(13 chapters · IoT, Docker, Edge AI)</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>Field Highlights &amp; International Proof</strong> — Shenzhen Global Awards Stage &amp; EU Horizon MATISSE Plenary (click to expand)</summary>
+  <br />
+  <table>
+    <tr>
+      <td width="50%" align="center" valign="top">
+        <img src="./assets/proof/huawei-shenzhen.jpg" width="100%" alt="Huawei ICT Competition 2025-2026 Global Final Awards Ceremony, Shenzhen" /><br />
+        <sub><strong>Shenzhen, China (June 2026)</strong> — Huawei ICT Competition Global Final (220,000+ participants, 2,000+ institutions, 100+ countries)</sub>
+      </td>
+      <td width="50%" align="center" valign="top">
+        <img src="./assets/proof/matisse-plenary.jpg" width="100%" alt="EU Horizon Europe MATISSE Istanbul Plenary" /><br />
+        <sub><strong>Istanbul Plenary</strong> — Led digital coordination for EU Horizon Europe MATISSE (27 consortium partners, 88 participants, 7 countries)</sub>
+      </td>
+    </tr>
+  </table>
+</details>
 
 <p align="center">
   <img src="./assets/divider.svg" width="90%" alt="" />
 </p>
 
 <p align="center">
-  <a href="https://www.datkanber.org/"><strong>Portfolio</strong></a> ·
-  <a href="https://blog.datkanber.org/">Blog</a> ·
+  <a href="https://www.datkanber.org/"><strong>Portfolio (datkanber.org)</strong></a> ·
   <a href="https://www.linkedin.com/in/burak2kanber">LinkedIn</a> ·
+  <a href="https://blog.datkanber.org/">Blog</a> ·
   <a href="https://orcid.org/0009-0006-5688-5372">ORCID</a> ·
   <a href="https://www.kaggle.com/kanberburak">Kaggle</a> ·
   <a href="https://store.datkanber.org/store/">Store</a> ·
-  <a href="mailto:burak2kanber@gmail.com">Email</a>
+  <a href="mailto:burak2kanber@gmail.com">burak2kanber@gmail.com</a>
 </p>
