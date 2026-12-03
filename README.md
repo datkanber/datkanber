@@ -13,14 +13,6 @@
 </p>
 
 <p align="center">
-  <sub>Digital Transformation Consultant · 3+ yrs industrial digital twins, WebXR, IoT &amp; AI · Open to remote across time zones.</sub>
-</p>
-
-<p align="center">
-  <img src="./assets/impact-strip.svg" width="100%" alt="Key impact: Top 2 of 220k+, 54 to 6 MB 72 Hz Quest 3, 98% YOLOv8 recall & 50+ IoT sensors, IEEE SIU 2025 & 7-country EU Horizon" />
-</p>
-
-<p align="center">
   <a href="https://ceng.ogu.edu.tr/Haber/Detay/60/esoguden-kuresel-teknolojide-tarihi-basari-ogrencilerimiz-dunya-ikincisi">
     <img src="./assets/huawei-award.svg" width="100%" alt="Huawei ICT Competition 2025–2026 Global Second Prize (Cloud Track) & 1st in Europe out of 220,000+ entrants" />
   </a>
