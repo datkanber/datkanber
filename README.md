@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/impact-strip.svg" width="100%" alt="Key impact: Top 2 of 220k+, 54 to 6 MB 72 Hz Quest 3, 98% YOLOv8 recall & -70% RPA cost, IEEE SIU 2025 & 7-country EU Horizon" />
+  <img src="./assets/impact-strip.svg" width="100%" alt="Key impact: Top 2 of 220k+, 54 to 6 MB 72 Hz Quest 3, 98% YOLOv8 recall & 50+ IoT sensors, IEEE SIU 2025 & 7-country EU Horizon" />
 </p>
 
 <p align="center">
@@ -127,7 +127,7 @@
   <tr>
     <td width="48" align="center"><img src="./assets/logos/matisse.png" width="36" height="36" alt="MATISSE" /></td>
     <td width="34%"><strong>Digital Transformation Consultant</strong><br /><a href="https://matisse-kdt.eu/">MATISSE (EU Horizon)</a> · <a href="https://ifarlab.ogu.edu.tr/">IFARLAB-EDIH</a><br /><sub>Jan 2026 – Present · Hybrid</sub></td>
-    <td>Sole dev of Web/VR factory digital twin, architected IFARLAB cloud platform (Docker/Node/React), trained YOLOv8 (<strong>98% recall</strong>), led digital ops for Istanbul Plenary (<strong>27 partners, 88 participants, 7 countries</strong>).</td>
+    <td>Sole dev of the <a href="https://www.asrlab.cloud/"><strong>MATISSE Monitoring Tool</strong></a> (Web/VR factory digital twin), architected IFARLAB cloud platform (Docker/Node/React), trained YOLOv8 (<strong>98% recall</strong>), led digital ops for Istanbul Plenary (<strong>27 partners, 88 participants, 7 countries</strong>).</td>
   </tr>
   <tr>
     <td width="48" align="center"><img src="./assets/logos/geoknow.png" width="36" height="36" alt="GeoKnow" /></td>
@@ -142,7 +142,7 @@
   <tr>
     <td width="48" align="center"><img src="./assets/logos/pcis.png" width="36" height="36" alt="PCIS" /></td>
     <td width="34%"><strong>SAP Specialist &amp; Automation Dev</strong><br />PCIS Industrial Software Solutions<br /><sub>Aug 2023 – Jul 2024 · Istanbul</sub></td>
-    <td>Customized SAP R/3 FI/SD &amp; e-Invoice workflows; engineered Dockerized API + ML-RPA pipeline auto-labeling <strong>30,000+ documents</strong> and cutting manual processing costs by <strong>~70%</strong>.</td>
+    <td>Resolved SAP R/3 FI &amp; SD support tickets via OneFlow, customized SAP FI/SD modules, and configured compliant e-Invoice processes.</td>
   </tr>
 </table>
 
@@ -175,8 +175,8 @@
   </tr>
 </table>
 
-<details>
-  <summary><strong>Field Highlights &amp; International Proof</strong> — Shenzhen Global Awards Stage &amp; EU Horizon MATISSE Plenary (click to expand)</summary>
+<details open>
+  <summary><strong>Field Highlights &amp; International Proof</strong> — Shenzhen Global Awards Stage &amp; EU Horizon MATISSE Plenary</summary>
   <br />
   <table>
     <tr>
